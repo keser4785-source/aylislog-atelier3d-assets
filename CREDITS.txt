@@ -1,4 +1,4 @@
-Stil Studyosu 3D v3 — Asset Credits
+Stil Studyosu 3D v5 — Asset Credits
 ====================================
 Base human, eyes, skin, clothing & hair assets generated via
 Blender 5.3.1 + MPFB 2.0.18 + official MakeHuman Community packs.
