@@ -11,19 +11,23 @@ Packs used (CC0 1.0 / CC-BY 4.0 per MakeHuman Community metadata):
   - underwear02, underwear03, underwear04, hats02, hats03, glasses02 (CC0/CC-BY)
   - dress02, skirts02, shirts02, pants02, shoes02, hair02 (CC-BY 4.0)
 
-Curated assets exported (139):
+Curated assets exported (143):
   - [accessory] aethelraed_unraed_cloche_hat
   - [accessory] elvs_ladies_sunglass1
   - [accessory] fedora01
   - [accessory] jujube_newsboy_cap
   - [accessory] kwnet_at_optical_glasses
   - [accessory] mindfront_knitted_hat_01
-  - [accessory] procedural_aylislog_chain_mini_bag
-  - [accessory] procedural_aylislog_quilted_clutch
   - [accessory] punkduck_glasses_modern_form
   - [accessory] toigo_gloves_long
   - [accessory] toigo_gloves_short
   - [accessory] toigo_round_glasses_leopard
+  - [bag] procedural_aylislog_atelier_tote
+  - [bag] procedural_aylislog_chain_mini_bag
+  - [bag] procedural_aylislog_crystal_evening_box
+  - [bag] procedural_aylislog_quilted_clutch
+  - [bag] procedural_aylislog_saddle_shoulder_bag
+  - [bag] procedural_aylislog_velvet_bucket_bag
   - [bikini] elvs_all_tied_up_bikini
   - [bikini] elvs_swimwear_micro_shorts
   - [bikini] elvs_vintage_swimwear1_50s_strapless
